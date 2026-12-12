@@ -1,3 +1,10 @@
+firmware_261212
+===============
+- Common user_io API for multi-sector SD card read/writes
+- Video mode toggle from Menu with F5/F6 (by retrofun)
+- Support for Raphnet N64 -> USB adapter (by tdelage)
+- Some bugfixes
+
 firmware_260409
 ===============
 - New RTC driver for PCF85263,DS3231 via MCP2221 USB/I2C bridge (thx to Eugene Azarov)
